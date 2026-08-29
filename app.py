@@ -110,7 +110,7 @@ Requirements:
         return solution, create_error_box("E2B_API_KEY is missing in the server environment.")
 
     try:
-        with Sandbox.create() as sandbox:
+        with Sandbox() as sandbox:
             execution = sandbox.run_code(solution)
 
             if execution.error:
